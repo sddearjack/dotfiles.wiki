@@ -1,5 +1,4 @@
-
-***
 ### Spotify using Mopidy
 
-adadsasd
+**1.** `sudo pacman -S mopidy`
+**2.** 
