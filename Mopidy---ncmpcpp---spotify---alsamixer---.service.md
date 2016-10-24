@@ -1,1 +1,1 @@
-### ### ## # Mopidy + ncmpcpp + spotify + alsamixer + .service 
+### Mopidy + spotify 
