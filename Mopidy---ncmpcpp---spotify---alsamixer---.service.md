@@ -1,1 +1,1 @@
-### Mopidy + spotify 
+### Spotify using Mopidy
